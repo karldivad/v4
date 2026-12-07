@@ -2,8 +2,8 @@ const config = require('./src/config');
 
 module.exports = {
   siteMetadata: {
-    title: 'Carlos Valencia - Portfolio',
-    description: 'Full Stack developer, worked on many frameworks and crazy about technology.',
+    title: 'Carlos Valencia',
+    description: 'Senior Full Stack Developer',
     siteUrl: 'https://karldivad.com', // No trailing slash allowed!
     image: '/og.jpg', // Path to your image you placed in the 'static' folder
   },

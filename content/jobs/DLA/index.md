@@ -7,7 +7,8 @@ range: 'Jan 2021 - Present'
 url: 'https://deutschla.com/'
 ---
 
-- Created JavaScript based e-commerce, advertisement solutions for PetSmart’s Hotel, NerdWallet Merch, Lowes Open Builder, Deutsch Coffee App and Snapple FAIcts.
-- Built and maintained Drupal projects for California Almonds, Recycle The Jug, and internal tools like Deutsch HR Links.
-- Delivered advertising pages for Keurig Dr Pepper using Salesforce Digital Experience and Carbonate Laravel framework over Docker. https://www.drpepper.com/s/ https://www.canadadry.com/ https://www.snapple.com/
-- Renovated Deutsch’s web presence https://www.deutsch.com/ and personalized employees’ year-end reviews at growthplan.deutsch.com (VPN).
+- Renovated digital portals for US brands including Dr Pepper, PetSmart Hotel, Walmart, NerdWallet Merch, Lowe's Open Builder, Canada Dry, 7UP, Snapple and more.
+- Collaborated on GenAI production solutions: contributed to an image generation platform using ComfyUI with fine-tuned Flux models integrated via Next.js, Python FastAPI, and AWS SDK, as well as GenAI copy and video campaigns for Snapple FAIcts and Mission: Impossible.
+- Enhanced enterprise Drupal portals for California Almonds, Real California Milk, and Deutsch using React and Tailwind CSS.
+- Designed and developed internal employee review portals for Deutsch using Ruby on Rails, React and Drupal APIs.
+- Maintained Keurig Dr Pepper brand experiences via Salesforce Digital Experience and containerized Laravel on Docker.

@@ -65,9 +65,10 @@ const Hero = () => {
   const four = (
     <>
       <p>
-        I am a Full Stack developer, and my knowledge of various technologies has helped me and my
-        clients solve many problems. I have been a Team Lead and have developed applications in less
-        than a week for priority releases.
+        Senior Full Stack Engineer with 7+ years building scalable web, mobile, and digital
+        marketing products for US and LATAM markets. Experienced in leading remote teams, shipping
+        fast-turnaround releases, and leveraging AI-assisted workflows with TypeScript, React,
+        Next.js, and Node.js.
       </p>
     </>
   );
